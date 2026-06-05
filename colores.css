@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Página */
+body{
+    background-color: #eaf4ff;
+    font-family: Arial, sans-serif;
+}
+
+/* Encabezado */
+header{
+    background-color: #0099ff;
+    text-align: center;
+    padding: 40px;
+    width: 100%;
+}
+
+header h1{
+    color: white;
+    font-size: 55px;
+    font-family: Georgia, serif;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+}
+
+/* Menú */
+nav{
+    background-color: #8a2be2;
+    text-align: center;
+    padding: 18px;
+    width: 100%;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #ffe600;
+}
+
+/* Contenido */
+section{
+    text-align: center;
+    margin-top: 60px;
+    padding: 20px;
+}
+
+section h2{
+    font-size: 35px;
+    color: #004aad;
+}
+
+section p{
+    font-size: 22px;
+    color: #444;
+    margin-top: 10px;
+}
+
+/* Texto abajo */
+aside{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 20px;
+    color: #333;
+}
+
