@@ -4,71 +4,63 @@
     box-sizing: border-box;
 }
 
-/* Página */
 body{
-    background-color: #eaf4ff;
+    background: #d8dee8;
     font-family: Arial, sans-serif;
 }
 
 /* Encabezado */
 header{
-    background-color: #0099ff;
+    background: #1695e8;
     text-align: center;
     padding: 40px;
-    width: 100%;
 }
 
 header h1{
     color: white;
-    font-size: 55px;
+    font-size: 60px;
     font-family: Georgia, serif;
-    text-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+    text-shadow: 3px 3px 6px gray;
 }
 
 /* Menú */
 nav{
-    background-color: #8a2be2;
+    background: #8a2be2;
     text-align: center;
-    padding: 18px;
-    width: 100%;
+    padding: 20px;
 }
 
 nav a{
     color: white;
     text-decoration: none;
-    margin: 15px;
-    font-size: 22px;
+    margin: 20px;
+    font-size: 20px;
     font-weight: bold;
-    transition: 0.3s;
 }
 
 nav a:hover{
-    color: #ffe600;
+    color: #ffd700;
 }
 
 /* Contenido */
 section{
     text-align: center;
-    margin-top: 60px;
-    padding: 20px;
+    margin-top: 80px;
 }
 
 section h2{
-    font-size: 35px;
     color: #004aad;
+    font-size: 50px;
 }
 
 section p{
     font-size: 22px;
-    color: #444;
     margin-top: 10px;
-}
-
-/* Texto abajo */
-aside{
-    text-align: center;
-    margin-top: 30px;
-    font-size: 20px;
     color: #333;
 }
 
+/* Design */
+.design{
+    margin-top: 40px;
+    font-size: 20px;
+}
